@@ -4,9 +4,10 @@
 angular.module('MenuApp')
 .config(RoutesConfig);
 
-RoutesConfig.$inject = ['$stateProvider'];
-function RoutesConfig($stateProvider) {
-    //redirect if no ther r=url macthes TO IMPLEMENT
+RoutesConfig.$inject = ['$stateProvider','$urlRouterProvider'];
+function RoutesConfig($stateProvider,$urlRouterProvider) {
+    //Redirect if nother url macthes 
+    $urlRouterProvider.otherwise('/');
 
     //Set UI states
     $stateProvider
