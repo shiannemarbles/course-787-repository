@@ -14,7 +14,7 @@
 * [Assignment 7 link](https://shiannemarbles.github.io/course-787-repository/module7-solution/)
 * [Assignment 8 link](https://shiannemarbles.github.io/course-787-repository/module8-solution/)
 * [Assignment 9 link](https://shiannemarbles.github.io/course-787-repository/module9-solution/)
-* [Assignment 10 link](n/a)
+* [Assignment 10 link](https://shiannemarbles.github.io/course-787-repository/module10-solution/)
 
 Enjoy :D
   
