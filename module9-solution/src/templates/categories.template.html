@@ -1,0 +1,8 @@
+<h2>Menu Categories</h2>
+<ul>
+    <li ng-repeat="c in $ctrl.categories">
+        <b>
+            <a ui-sref="items({categoryShortName: c.short_name})">{{c.name}}</a>
+        </b>
+    </li>
+</ul>
