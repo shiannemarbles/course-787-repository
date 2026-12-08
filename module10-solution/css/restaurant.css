@@ -200,3 +200,43 @@ a[ui-sref="admin.auth"] {
   }
   /* End Header */
 }
+
+/* Sign Up Form */
+.signup-container input {
+    color: #333;
+    background-color: #fff;
+    width: 300px;
+    max-width: 100%;
+    padding: 8px 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* SignUp CSS for better readbility (couldnt see well before) */
+.signup-container input::placeholder {
+    color: #777;
+}
+
+.signup-container legend {
+    color: #fff;
+}
+
+.signup-container form span {
+    color: #ffb3b3;
+    margin-left: 8px;
+}
+
+.signup-container button {
+    background-color: #f6b319;
+    color: #61122f;
+    font-weight: bold;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 4px;
+}
+
+.signup-container button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

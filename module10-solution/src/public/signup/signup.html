@@ -1,1 +1,63 @@
-<h1>Signup Page</h1>
+<div class="container signup-container">
+    <h2>Sign Up</h2>
+
+    <fieldset>
+        <legend>Newsletter Registration</legend>
+
+        <form name="signupForm" novalidate>
+            <!-- first name -->
+            <input type="text" name="firstName" placeholder="Type your first name"
+            ng-model="signup.user.firstName"
+            required>
+            <!-- {{ signup.user.firstName }} -->
+            <span ng-if="signupForm.firstName.$invalid &&
+             signupForm.firstName.$touched">
+             First name is required.</span>
+            <br>
+
+            <!-- last name -->
+            <input type="text" name="lastName" placeholder="Type your last name"
+            ng-model="signup.user.lastName"
+            required>
+            <!-- {{ signup.user.lastName }} -->
+            <span ng-if="signupForm.lastName.$invalid &&
+             signupForm.lastName.$touched">
+             Last name is required.</span>
+            <br>
+
+            <!-- email -->
+            <input type="email" name="email" placeholder="Email"
+            ng-model="signup.user.email"
+            required>
+            <span ng-if="signupForm.email.$invalid && signupForm.email.$touched">
+                Must be a valid email address: handle@domain format
+            </span>
+            <br>
+
+            <!-- phone -->
+            <input type="text" name="phone" placeholder="Phone ###-###-####"
+            ng-model="signup.user.phone"
+            pattern="(\d{3})-(\d{3})-(\d{4})"
+            required>
+            <span ng-if="signupForm.phone.$invalid && signupForm.phone.$touched">
+                Phone must be in the format ###-###-####.
+            </span>
+            <br>
+
+            <!-- favorite Menu Item-->
+            <input type="text" name="favoriteItem" placeholder="Favorite menu number (e.g. L1)"
+            ng-model="signup.user.favoriteItem"
+            required>
+            <!-- {{ signup.user.favoriteItem }} -->
+            <span ng-if="signupForm.favoriteItem.$invalid &&
+             signupForm.favoriteItem.$touched">
+             This field is required.</span>
+            <br>
+
+            <button
+            ng-disabled="signupForm.$invalid"
+            ng-click="signup.submit()">Submit</button>
+
+        </form>
+    </fieldset>
+</div>
