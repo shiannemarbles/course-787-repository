@@ -22,8 +22,13 @@ function MenuService($http, ApiPath) {
     });
   };
 
+  //for signup API call
+  service.getMenuItem = function (category, menuIndex) {
+    return $http.get(ApiPath + '/menu_items/' + category + '/menu_items/' + menuIndex +'.json').then(function (response) {
+      return response.data;
+    });
+  };
+
 }
-
-
 
 })();

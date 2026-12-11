@@ -46,17 +46,27 @@
 
             <!-- favorite Menu Item-->
             <input type="text" name="favoriteItem" placeholder="Favorite menu number (e.g. L1)"
-            ng-model="signup.user.favoriteItem"
-            required>
+            ng-model="signup.user.favoriteItem">
+            
+            <span ng-if="signup.invalidItem">
+                No such menu number exists
+            </span>
+
             <!-- {{ signup.user.favoriteItem }} -->
-            <span ng-if="signupForm.favoriteItem.$invalid &&
-             signupForm.favoriteItem.$touched">
-             This field is required.</span>
+            <span ng-if="signup.requestError">
+                Unable to retrieve menu item. Please try again.
+            </span>
             <br>
 
             <button
-            ng-disabled="signupForm.$invalid"
+            ng-disabled="signupForm.$invalid || signup.submitting"
             ng-click="signup.submit()">Submit</button>
+
+            <div ng-if="signup.completed">
+                Your information has been saved
+            </div>
+
+            
 
         </form>
     </fieldset>
