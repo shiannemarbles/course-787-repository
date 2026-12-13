@@ -201,7 +201,7 @@ a[ui-sref="admin.auth"] {
   /* End Header */
 }
 
-/* Sign Up Form */
+/* sign up form css*/
 .signup-container input {
     color: #333;
     background-color: #fff;
@@ -213,7 +213,7 @@ a[ui-sref="admin.auth"] {
     border-radius: 4px;
 }
 
-/* SignUp CSS for better readbility (couldnt see well before) */
+/* signup for better readbility (couldnt see well before) */
 .signup-container input::placeholder {
     color: #777;
 }
@@ -239,4 +239,21 @@ a[ui-sref="admin.auth"] {
 .signup-container button:disabled {
     opacity: 0.5;
     cursor: not-allowed;
+}
+
+/* myinfo */
+.my-info-container legend {
+    color: #fff;
+}
+.my-info-container fieldset {
+    margin-bottom: 25px;
+}
+
+.my-info-container p {
+    margin-bottom: 10px;
+}
+
+.my-info-container a {
+    color: #f6b319;
+    font-weight: bold;
 }

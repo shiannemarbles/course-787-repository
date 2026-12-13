@@ -1,3 +1,4 @@
+<!-- container for stylings -->
 <div class="container signup-container">
     <h2>Sign Up</h2>
 
@@ -62,12 +63,11 @@
             ng-disabled="signupForm.$invalid || signup.submitting"
             ng-click="signup.submit()">Submit</button>
 
-            <div ng-if="signup.completed">
-                Your information has been saved
-            </div>
-
-            
-
         </form>
+
+         <div ng-if="signup.completed">
+                Your information has been saved
+         </div>
+         
     </fieldset>
 </div>

@@ -29,7 +29,8 @@ function routeConfig ($stateProvider) {
     // My Info State
     .state('public.my-info', {
       url: '/my-info',
-      templateUrl: 'src/public/my-info/my-info.html'
+      templateUrl: 'src/public/my-info/my-info.html',
+      controller: 'MyInfoController as myInfo'
     })
 
     .state('public.menu', {

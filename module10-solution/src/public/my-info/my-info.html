@@ -1,1 +1,51 @@
-<h1>My Info Page</h1>
+<!-- container for stylings -->
+<div class="container my-info-container">
+    <h2>My Info</h2>
+
+    <!-- if user hasn't registered -->
+     <div ng-if="myInfo.user === null">
+        Not Signed Up Yet.
+        <a ui-sref="public.signup">Sign Up Now!</a>
+     </div>
+
+     <!-- User exists, display their information -->
+    
+     <div ng-if="myInfo.user !== null">
+        <fieldset>
+            <legend class="myinfo">Registration Information</legend>
+            <p>
+                <strong>First Name:</strong>
+                {{myInfo.user.firstName}}
+            </p>
+
+            <p>
+                <strong>Last Name:</strong>
+                {{myInfo.user.lastName}}
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                {{myInfo.user.email}}
+            </p>
+
+            <p>
+                <strong>Phone:</strong>
+                {{myInfo.user.phone}}
+            </p>
+
+        </fieldset>
+
+        <fieldset>
+            <legend class="myinfo">Favorite Menu Item</legend>
+
+            <div class="row">
+                <menu-item
+                    menu-item="myInfo.user.favoriteMenuItem"
+                    category-short-name="myInfo.categoryShortName" >
+                </menu-item>
+            </div>
+
+        </fieldset>
+     </div>
+
+</div>
