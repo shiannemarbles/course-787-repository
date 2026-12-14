@@ -25,10 +25,10 @@ describe('menucategories', function () {
         price_large: 18.95
     };
 
-    $httpBackend.whenGET(ApiPath + '/menu_items/SP/menu_items/2.json'
+    $httpBackend.whenGET(ApiPath + '/menu_items/SP/menu_items/1.json'
     ).respond(200,favItem);
 
-    menuService.getMenuItem('SP',2).then(function(response) {
+    menuService.getMenuItem('SP',1).then(function(response) {
       expect(response).toEqual(favItem);
     });
 
